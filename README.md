@@ -43,7 +43,7 @@ Latin America), warehouse sizes (50 k–500 k sq ft), numbers of HTMs and VT
 sizes, complexity levels and risk categories. Estimated duration and cost are
 computed based on project scale and risk; actual duration and cost deviate from
 estimates according to complexity and risk. Tool usage flags indicate whether
-planning tools such as the **Visualisation and Optimisation Suite (VOS)**,
+planning tools such as **VOS**,
 **Computer‑Aided Design (CAD)** or **Tower** stacking software were used. These tools
 help improve layout design and reduce commissioning time. Commissioning days,
 schedule variance and cost variance are derived fields.
