@@ -7,13 +7,11 @@ large‑scale warehouse automation deployments for **GreyOrange**. GreyOrange’
 Relay Pick solution leverages a hybrid fleet of **vertical tote movers (VTMs)** and
 **horizontal tote movers (HTMs)**. VTMs move totes within aisles and rearrange them
 within storage bays, while HTMs shuttle totes from cantilevers to work stations at
-high speed (13 ft/s) and automatically lift totes to an ergonomic height
-【628455820589393†L147-L156】. Using VTMs and HTMs together maximises vertical space
+high speed (13 ft/s) and automatically lift totes to an ergonomic height. Using VTMs and HTMs together maximises vertical space
 utilisation and increases throughput, enabling high‑density storage (up to five
-totes deep) and up to **400 tote presentations per hour**【628455820589393†L112-L117】【628455820589393†L166-L173】. The
+totes deep) and up to **400 tote presentations per hour**. The
 GreyMatter warehouse execution system (WES) orchestrates these robots alongside other
-technologies to reduce fulfilment cost per unit and improve peak‑season performance
-【797358567226614†L131-L134】.
+technologies to reduce fulfilment cost per unit and improve peak‑season performance.
 
 The synthetic dataset and analysis in this repository allow a Project Manager to explore
 how various factors—such as warehouse size, robot mix, risk level and tool usage—influence
@@ -34,8 +32,6 @@ useful for training, benchmarking or preparing for real implementations.
   questions by computing descriptive statistics, running simple linear regressions
   and producing diagnostic plots (optional). The questions cover complexity
   effects, robot mix, tool utilisation, risk categories and regional differences.
-- **`pm_tools.xlsx`** – Excel workbook listing typical tools (VOS, CAD, Tower, HTM,
-  VTM) and installation tasks required for warehouse automation projects.
 - **Environment files** – `requirements.txt` and `environment.yml` describe the
   Python dependencies needed to run the scripts.
 
@@ -141,5 +137,4 @@ These patterns are illustrative; they should be validated with real project data
 ## Acknowledgements
 
 The descriptions of HTMs and VTMs, and the performance characteristics of GreyOrange’s
-Relay Pick solution, are based on information available on the GreyOrange website
-【628455820589393†L112-L117】【628455820589393†L147-L156】【628455820589393†L166-L173】【797358567226614†L131-L134】.
+Relay Pick solution, are based on information available on the GreyOrange website.
